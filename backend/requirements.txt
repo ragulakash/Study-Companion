@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+markitdown
+chromadb
+google-genai
+python-dotenv
+pydantic
+python-multipart

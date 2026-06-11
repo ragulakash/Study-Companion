@@ -1,0 +1,38 @@
+# Node.js dependencies and builds
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python environments and compilation
+.venv/
+venv/
+ENV/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.tox/
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Application Local Storage & Databases
+*.db
+chroma_db/
+uploads/*
+!uploads/.gitkeep
+
+# Environments & Private credentials
+.env
+.env.local
+.env.*.local
